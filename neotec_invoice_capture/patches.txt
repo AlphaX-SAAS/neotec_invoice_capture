@@ -1,0 +1,5 @@
+[pre_model_sync]
+
+[post_model_sync]
+neotec_invoice_capture.patches.v1_1.set_rule_document
+neotec_invoice_capture.patches.v2_0.set_target_fields
